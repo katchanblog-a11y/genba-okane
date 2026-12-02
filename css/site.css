@@ -122,3 +122,18 @@ h2[id],h3[id]{scroll-margin-top:16px}
 .newest ul{margin:0;padding-left:1.2em}
 .newest li{margin:4px 0}
 .cat-desc{margin-top:-6px}
+
+/* CTA強化 */
+.btn{margin-top:12px;padding:13px 22px;font-size:16px;box-shadow:0 3px 0 var(--safety-deep);transition:transform .08s ease,box-shadow .08s ease}
+.btn::after{content:" ›";font-weight:900}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--safety-deep)}
+.btn-wide{display:block;text-align:center}
+@media(max-width:620px){.next .btn{display:block;text-align:center}}
+.btn-note{margin:8px 0 0 !important;font-size:12.5px !important;color:var(--ink-2)}
+.quick-cta{margin:16px 0 6px;padding:16px 18px;border:2px solid var(--safety);border-radius:12px;background:var(--card)}
+.quick-cta p{margin:0}
+.quick-cta .qc-label{font-size:12.5px;font-weight:800;color:#7a4f00}
+.quick-cta .qc-name{font-size:18px;font-weight:900;margin-top:2px}
+.quick-cta .qc-pt{font-size:14px;color:var(--ink-2);margin-top:4px}
+.quick-cta .qc-small{font-size:12px;color:var(--ink-2);margin-top:8px}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
