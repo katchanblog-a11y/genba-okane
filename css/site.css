@@ -18,9 +18,9 @@ img{max-width:100%;height:auto}
 .site-head{background:var(--card);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:.02em}
-.logo-mark{width:30px;height:30px;border-radius:8px;background:var(--safety);display:grid;place-items:center;color:var(--ink);font-size:15px;font-weight:900}
+.logo-mark{width:30px;height:30px;border-radius:8px;background:var(--safety);display:grid;place-items:center;color:var(--ink);font-size:15px;font-weight:800}
 .site-nav{display:flex;gap:16px;font-size:14px}
-.site-nav a{text-decoration:none;color:var(--ink-2);font-weight:600}
+.site-nav a{text-decoration:none;color:var(--ink-2);font-weight:700}
 @media(max-width:520px){.site-nav{display:none}}
 .site-foot{margin-top:72px;background:var(--ink);color:#c5cbd1;font-size:13px;padding:32px 0 40px}
 .site-foot a{color:#e9ecef}
@@ -28,7 +28,7 @@ img{max-width:100%;height:auto}
 .site-foot p{margin:6px 0}
 
 /* 見出し・本文 */
-h1{font-size:clamp(26px,6vw,36px);line-height:1.4;margin:0 0 14px;font-weight:900;letter-spacing:.01em}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.4;margin:0 0 14px;font-weight:800;letter-spacing:.01em}
 h2{font-size:22px;line-height:1.5;margin:48px 0 14px;font-weight:800;padding-left:12px;border-left:5px solid var(--safety)}
 h3{font-size:18px;margin:28px 0 8px;font-weight:800}
 .lede{color:var(--ink-2);margin:0 0 6px}
@@ -61,7 +61,7 @@ h3{font-size:18px;margin:28px 0 8px;font-weight:800}
 .input-unit span{padding:0 12px;color:var(--ink-3);font-size:14px;white-space:nowrap}
 select{width:100%;border:2px solid var(--line);border-radius:10px;font-size:16px;padding:10px 12px;font-family:inherit;background:#fff;color:var(--ink)}
 select:focus{outline:0;border-color:var(--safety)}
-.check{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+.check{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px}
 .check input{width:20px;height:20px;accent-color:var(--safety)}
 details.more{margin-top:18px;border-top:1px dashed var(--line);padding-top:12px}
 details.more summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:14px}
@@ -69,8 +69,8 @@ details.more .form-grid{margin-top:14px}
 
 /* 結果 */
 .result{margin-top:18px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:24px 22px}
-.result .r-label{font-size:14px;color:#c8d3df;font-weight:600}
-.result .r-big{font-size:clamp(38px,10vw,54px);font-weight:900;line-height:1.15;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.result .r-label{font-size:14px;color:#c8d3df;font-weight:700}
+.result .r-big{font-size:clamp(38px,10vw,54px);font-weight:800;line-height:1.15;letter-spacing:.01em;font-variant-numeric:tabular-nums}
 .result .r-big small{font-size:.45em;font-weight:700;margin-left:4px}
 .r-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
 .r-row div{background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
@@ -125,7 +125,7 @@ h2[id],h3[id]{scroll-margin-top:16px}
 
 /* CTA強化 */
 .btn{margin-top:12px;padding:13px 22px;font-size:16px;box-shadow:0 3px 0 var(--safety-deep);transition:transform .08s ease,box-shadow .08s ease}
-.btn::after{content:" ›";font-weight:900}
+.btn::after{content:" ›";font-weight:800}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--safety-deep)}
 .btn-wide{display:block;text-align:center}
 @media(max-width:620px){.next .btn{display:block;text-align:center}}
@@ -133,7 +133,7 @@ h2[id],h3[id]{scroll-margin-top:16px}
 .quick-cta{margin:16px 0 6px;padding:16px 18px;border:2px solid var(--safety);border-radius:12px;background:var(--card)}
 .quick-cta p{margin:0}
 .quick-cta .qc-label{font-size:12.5px;font-weight:800;color:#7a4f00}
-.quick-cta .qc-name{font-size:18px;font-weight:900;margin-top:2px}
+.quick-cta .qc-name{font-size:18px;font-weight:800;margin-top:2px}
 .quick-cta .qc-pt{font-size:14px;color:var(--ink-2);margin-top:4px}
 .quick-cta .qc-small{font-size:12px;color:var(--ink-2);margin-top:8px}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
